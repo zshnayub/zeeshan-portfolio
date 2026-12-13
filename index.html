@@ -6,22 +6,30 @@
   <meta name="description" content="Zeeshan Ayub — e-commerce creative portfolio, Amazon listing imagery, Premium A+ content and commercial video.">
   <title>Zeeshan Ayub — E-commerce Creative Portfolio</title>
   <style>
-    :root { color-scheme: dark; --bg:#111310; --panel:#1b1e19; --text:#f3f2ec; --muted:#aaa99e; --accent:#c6d66b; }
+    :root { color-scheme:dark; --bg:#111310; --panel:#1b1e19; --text:#f3f2ec; --muted:#aaa99e; --accent:#c6d66b; }
     * { box-sizing:border-box; }
-    body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 Arial, sans-serif; }
-    header, main, footer { width:min(1100px, calc(100% - 40px)); margin:auto; }
+    body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 Arial,sans-serif; }
+    a { color:var(--accent); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    header, main, footer { width:min(1100px,calc(100% - 40px)); margin:auto; }
     header { padding:28px 0; display:flex; justify-content:space-between; gap:20px; border-bottom:1px solid #34372f; }
     .brand { font-weight:700; letter-spacing:.04em; }
-    header a, footer a { color:var(--accent); text-decoration:none; }
     .hero { padding:100px 0 80px; }
     .eyebrow { color:var(--accent); text-transform:uppercase; letter-spacing:.16em; font-size:12px; font-weight:700; }
     h1 { max-width:850px; margin:18px 0; font-size:clamp(42px,8vw,82px); line-height:1.02; letter-spacing:-.055em; }
     .intro { max-width:650px; color:var(--muted); font-size:19px; }
     .section { padding:48px 0 80px; border-top:1px solid #34372f; }
     h2 { font-size:30px; margin:0 0 12px; }
-    .note { color:var(--muted); max-width:650px; }
-    .status { margin-top:28px; padding:22px; background:var(--panel); border:1px solid #34372f; border-radius:12px; color:var(--muted); }
+    .note { color:var(--muted); max-width:650px; margin-bottom:28px; }
+    .project { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(280px,.9fr); overflow:hidden; background:var(--panel); border:1px solid #34372f; border-radius:14px; }
+    .project-image { min-height:300px; background:#20231d; display:flex; align-items:center; justify-content:center; }
+    .project-image img { display:block; width:100%; height:100%; min-height:300px; object-fit:cover; }
+    .project-copy { padding:clamp(24px,4vw,42px); display:flex; flex-direction:column; align-items:flex-start; justify-content:center; }
+    .project-copy h3 { font-size:clamp(26px,4vw,36px); line-height:1.1; margin:12px 0; }
+    .project-copy p { color:var(--muted); margin:0 0 22px; }
+    .project-link { display:inline-block; padding:11px 16px; border:1px solid var(--accent); border-radius:7px; font-weight:700; }
     footer { padding:28px 0 50px; color:var(--muted); border-top:1px solid #34372f; font-size:14px; }
+    @media (max-width:700px) { header,main,footer { width:calc(100% - 28px); } .hero { padding:64px 0 56px; } .project { grid-template-columns:1fr; } .project-image,.project-image img { min-height:220px; } .section { padding:38px 0 60px; } }
   </style>
 </head>
 <body>
@@ -37,8 +45,18 @@
     </section>
     <section class="section">
       <h2>Selected case studies</h2>
-      <p class="note">This portfolio is being assembled project by project. Each case study will have its own dedicated page and only its verified project assets.</p>
-      <div class="status">Case studies are being prepared. No product images have been assigned to this page yet.</div>
+      <p class="note">A selection of e-commerce creative projects, presented through their actual deliverables and dedicated case studies.</p>
+      <article class="project">
+        <div class="project-image">
+          <img src="projects/texcraft-bath-towel/listing-images/01.avif" alt="Texcraft Bath Towel listing creative" loading="lazy">
+        </div>
+        <div class="project-copy">
+          <div class="eyebrow">Texcraft · Bath Towel</div>
+          <h3>Product storytelling, across the full content set.</h3>
+          <p>Nine listing images, a dedicated EBC creative and a product advertisement video — brought together in one case study.</p>
+          <a class="project-link" href="projects/texcraft-bath-towel/">Explore case study</a>
+        </div>
+      </article>
     </section>
   </main>
   <footer>© Zeeshan Ayub · E-commerce design & visual content</footer>
