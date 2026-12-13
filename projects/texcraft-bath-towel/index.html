@@ -8,9 +8,11 @@
   <style>
     :root { color-scheme:dark; --bg:#111310; --panel:#1b1e19; --text:#f3f2ec; --muted:#aaa99e; --accent:#c6d66b; }
     * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
     body { margin:0; background:var(--bg); color:var(--text); font:16px/1.65 Arial,sans-serif; }
     a { color:var(--accent); text-decoration:none; }
-    .wrap { width:min(1040px,calc(100% - 40px)); margin:auto; }
+    a:hover { text-decoration:underline; }
+    .wrap { width:min(1120px,calc(100% - 40px)); margin:auto; }
     header { padding:26px 0; border-bottom:1px solid #34372f; }
     .brand { font-weight:700; letter-spacing:.06em; }
     .hero { padding:76px 0 66px; }
@@ -23,10 +25,17 @@
     .fact,.panel { background:var(--panel); border:1px solid #34372f; border-radius:12px; padding:18px; }
     .fact span { display:block; color:var(--muted); font-size:12px; text-transform:uppercase; letter-spacing:.1em; }
     .fact strong { display:block; margin-top:5px; }
-    section.content { padding:44px 0; border-top:1px solid #34372f; }
-    .panel { color:var(--muted); }
-    .panel strong { color:var(--text); }
+    section.content { padding:52px 0; border-top:1px solid #34372f; }
+    .section-intro { color:var(--muted); margin:0 0 26px; }
+    .gallery { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
+    .creative { margin:0; background:var(--panel); border:1px solid #34372f; border-radius:12px; overflow:hidden; }
+    .creative img { display:block; width:100%; height:auto; background:#20231d; }
+    .creative figcaption { padding:10px 14px; color:var(--muted); font-size:13px; }
+    .ebc-frame { max-width:900px; }
+    .video-frame { width:100%; max-width:960px; display:block; background:#000; border:1px solid #34372f; border-radius:12px; }
+    .asset-link { display:inline-block; margin-top:12px; font-size:14px; }
     footer { padding:30px 0 50px; color:var(--muted); border-top:1px solid #34372f; font-size:14px; }
+    @media (max-width:680px) { .wrap { width:min(100% - 28px,1120px); } .hero { padding:54px 0 48px; } .gallery { grid-template-columns:1fr; gap:14px; } section.content { padding:40px 0; } }
   </style>
 </head>
 <body>
@@ -43,26 +52,51 @@
         <div class="fact"><span>Creative ownership</span><strong>Created by Zeeshan Ayub</strong></div>
       </div>
     </section>
+
     <section class="content">
       <div class="eyebrow">01 / Project overview</div>
       <h2>Building a clear product story.</h2>
-      <p class="muted">This case study documents the e-commerce creative work developed for Texcraft Bath Towel. The project includes nine listing images, one EBC creative and one product video. Product details and creative rationale will be added from the verified project assets, without inventing specifications or performance claims.</p>
+      <p class="section-intro">This case study brings together the three deliverable types created for Texcraft Bath Towel: the listing image sequence, the dedicated EBC creative and the product advertisement video. Each is presented in its own section.</p>
     </section>
-    <section class="content">
+
+    <section class="content" id="listing-images">
       <div class="eyebrow">02 / Listing image system</div>
       <h2>Nine listing images</h2>
-      <div class="panel"><strong>Listing image assets to be added.</strong><br>The nine original listing creatives will be displayed in their intended sequence after the files are uploaded and verified in this project folder.</div>
+      <p class="section-intro">The complete listing creative sequence, presented in its original numbered order.</p>
+      <div class="gallery">
+        <figure class="creative"><img src="listing-images/01.avif" alt="Texcraft Bath Towel listing image 1" loading="lazy"><figcaption>Listing image 01</figcaption></figure>
+        <figure class="creative"><img src="listing-images/02.avif" alt="Texcraft Bath Towel listing image 2" loading="lazy"><figcaption>Listing image 02</figcaption></figure>
+        <figure class="creative"><img src="listing-images/03.avif" alt="Texcraft Bath Towel listing image 3" loading="lazy"><figcaption>Listing image 03</figcaption></figure>
+        <figure class="creative"><img src="listing-images/04.avif" alt="Texcraft Bath Towel listing image 4" loading="lazy"><figcaption>Listing image 04</figcaption></figure>
+        <figure class="creative"><img src="listing-images/05.avif" alt="Texcraft Bath Towel listing image 5" loading="lazy"><figcaption>Listing image 05</figcaption></figure>
+        <figure class="creative"><img src="listing-images/06.avif" alt="Texcraft Bath Towel listing image 6" loading="lazy"><figcaption>Listing image 06</figcaption></figure>
+        <figure class="creative"><img src="listing-images/07.avif" alt="Texcraft Bath Towel listing image 7" loading="lazy"><figcaption>Listing image 07</figcaption></figure>
+        <figure class="creative"><img src="listing-images/08.avif" alt="Texcraft Bath Towel listing image 8" loading="lazy"><figcaption>Listing image 08</figcaption></figure>
+        <figure class="creative"><img src="listing-images/09.avif" alt="Texcraft Bath Towel listing image 9" loading="lazy"><figcaption>Listing image 09</figcaption></figure>
+      </div>
     </section>
-    <section class="content">
+
+    <section class="content" id="ebc">
       <div class="eyebrow">03 / EBC content</div>
       <h2>Enhanced Brand Content</h2>
-      <div class="panel"><strong>Bath Towel T.jpg — confirmed EBC asset.</strong><br>This is the dedicated EBC creative for the Texcraft Bath Towel project. It will be presented separately from the nine listing images.</div>
+      <p class="section-intro">The dedicated EBC creative, kept separate from the listing image sequence.</p>
+      <figure class="creative ebc-frame">
+        <img src="ebc/Bath%20Towel%20T.jpg" alt="Texcraft Bath Towel EBC creative" loading="lazy">
+        <figcaption>Texcraft Bath Towel — EBC creative</figcaption>
+      </figure>
     </section>
-    <section class="content">
+
+    <section class="content" id="video">
       <div class="eyebrow">04 / Product video</div>
-      <h2>Motion content</h2>
-      <div class="panel"><strong>Product video asset to be added.</strong><br>The original Bath Towel advertisement video will be embedded after it is uploaded and verified in this project folder.</div>
+      <h2>Advertisement video</h2>
+      <p class="section-intro">The product video created for the Texcraft Bath Towel project.</p>
+      <video class="video-frame" controls preload="metadata" playsinline>
+        <source src="video/Bath%20Sheet%20-%20Ad%20Video.mp4" type="video/mp4">
+        Your browser does not support HTML video.
+      </video>
+      <a class="asset-link" href="video/Bath%20Sheet%20-%20Ad%20Video.mp4">Open video file</a>
     </section>
+
     <section class="content">
       <div class="eyebrow">05 / Creative ownership</div>
       <h2>Created by Zeeshan Ayub.</h2>
